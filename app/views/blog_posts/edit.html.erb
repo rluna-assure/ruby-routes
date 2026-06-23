@@ -1,0 +1,22 @@
+<h1>Edit blog post</h1>
+
+<%= form_with model: @blog_post, local: true do |form| %>
+  <div class="field">
+    <%= form.label :title %>
+    <%= form.text_field :title %>
+  </div>
+
+  <div>
+    <%= form.submit "Edit"%>
+  </div>
+
+  <div class="actions">
+    <%= form.submit "Update Blog Post" %>
+  </div>
+<% end %>
+
+<br>
+<div>
+  <%= link_to 'Back to Blog Posts', blog_posts_path %>
+</div>
+<%= button_to "Destroy this blog post", @blog_post, method: :delete, confirm: "Are you sure?" %>

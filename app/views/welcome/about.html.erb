@@ -1,0 +1,8 @@
+<h1>about</h1>
+<ul>
+    
+    <% @blog_posts.contributors.compact.each do |contributor| %>
+        <%# <%= @blog_posts.contributors %> 
+        <li><%= contributor.titleize%></li>
+    <% end %>
+</ul>

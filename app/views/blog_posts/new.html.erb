@@ -1,0 +1,26 @@
+<h1>New blog post</h1>
+
+<%= form_with model: @blog_post, local: true do |form| %>
+  <div class="field">
+    <%= form.label :title %>
+    <%= form.text_field :title %>
+    <%= form.label :description%>
+    <%= form.text_area :description %>
+    <%= form.label :author%>
+    <%= form.text_field :author%>
+    <%= form.file_field :image %>
+  </div>
+
+  <div>
+    <%= form.submit "Create"%>
+  </div>
+
+  <div class="actions">
+    <%= form.submit "Create Blog Post" %>
+  </div>
+<% end %>
+
+<br>
+<div>
+  <%= link_to 'Back to Blog Posts', blog_posts_path %>
+</div>
